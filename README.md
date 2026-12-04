@@ -64,6 +64,18 @@ Windows:
 python -m venv .venv
 .venv\Scripts\activate
 ```
+## 🏗️ Project Workflow
+
+```mermaid
+flowchart TD
+    A[Enter Target Domain / IP] --> B[Subdomain Enumeration]
+    B --> C[Port Scanning]
+    C --> D[Service Detection]
+    D --> E[Version Detection]
+    E --> F[Risk Assessment]
+    F --> G[Dashboard & Scan History]
+    G --> H[Generate Reports]
+
 
 ### 3. Install dependencies
 
