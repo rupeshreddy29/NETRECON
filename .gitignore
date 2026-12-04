@@ -1,8 +1,30 @@
+# Python cache
 __pycache__/
 *.py[cod]
+
+# Virtual environments
 venv/
 .venv/
-.env
-.idea/
+env/
+
+# IDE files
 .vscode/
+.idea/
+
+# Sensitive files
+.env
+*.key
+*.pem
+
+# Generated files
 *.log
+*.tmp
+
+# Scan history and generated reports
+scan_history.json
+reports/
+*.pdf
+*.xlsx
+
+# GeoIP database
+*.mmdb
