@@ -1,0 +1,7 @@
+PyQt5
+requests
+matplotlib
+openpyxl
+reportlab
+pandas
+folium
