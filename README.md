@@ -1,8 +1,12 @@
 # NETRECON
 
+<p align="center">
+  <img src="netrecon-banner.png" width="100%" alt="NETRECON Banner">
+</p>
+
 ### Advanced Port Scanner & Network Reconnaissance Tool
 
-NETRECON is a Python-based desktop application built to support basic
+NETRECON is a Pyth  on-based desktop application built to support basic
 network reconnaissance and port-scanning activities. It provides a
 graphical interface for entering a target, selecting a port range,
 configuring scan settings, reviewing discovered services and subdomains,
